@@ -1,0 +1,240 @@
+/* 기본 리셋 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 단순 헤더 스타일 */
+.simple-header {
+    background-color: #fff;
+    padding: 15px 50px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+.simple-header h1 a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+/* 메인 상세 컨테이너 */
+.detail-main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 상품 상세 컨테이너 (이미지 + 정보) */
+.product-detail-container {
+    display: flex;
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eee;
+}
+
+/* 1. 상품 이미지 영역 */
+.product-image-area {
+    flex: 1; /* 너비를 균등하게 나눕니다 */
+    max-width: 50%;
+}
+
+.main-image img {
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+}
+
+.thumbnail-images {
+    display: flex;
+    gap: 10px;
+}
+.thumbnail-images img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+.thumbnail-images img:hover {
+    opacity: 1;
+    border-color: #007BFF;
+}
+
+/* 2. 상품 정보 영역 */
+.product-info-area {
+    flex: 1;
+    padding-top: 10px;
+}
+
+.product-title {
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.product-brand {
+    color: #999;
+    margin-bottom: 20px;
+}
+
+.price-section {
+    margin-bottom: 20px;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 10px;
+}
+
+.sale-price {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #DC3545; /* 강조색 */
+    margin-right: 10px;
+}
+
+.discount-rate {
+    color: #28A745;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+/* 옵션 및 수량 */
+.option-group, .quantity-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+select, input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 200px; /* 옵션 드롭다운 너비 제한 */
+}
+
+/* 총 가격 표시 */
+.total-price-display {
+    text-align: right;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin: 20px 0;
+    padding-top: 15px;
+    border-top: 2px solid #333;
+}
+
+.total-price-display #total-price {
+    color: #007BFF;
+}
+
+/* 구매 버튼 */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.action-buttons .btn {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cart-btn {
+    background-color: #FFC107; /* 장바구니: 노란색 */
+    color: #333;
+}
+.cart-btn:hover {
+    background-color: #E0A800;
+}
+
+.buy-btn {
+    background-color: #007BFF; /* 바로 구매: 파란색 */
+    color: white;
+}
+.buy-btn:hover {
+    background-color: #0056b3;
+}
+
+/* 3. 상세 설명 섹션 */
+.description-section {
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+.description-section h3 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* 푸터 (기존과 동일) */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* -------------------------------------- */
+/* 📱 반응형 (모바일) */
+/* -------------------------------------- */
+@media (max-width: 768px) {
+    .detail-main {
+        margin: 10px;
+        padding: 10px;
+    }
+    
+    /* 상세 컨테이너를 세로로 쌓습니다 */
+    .product-detail-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .product-image-area, .product-info-area {
+        max-width: 100%;
+    }
+    
+    .thumbnail-images {
+        justify-content: center;
+    }
+    .thumbnail-images img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* 버튼도 한 줄씩 차지하도록 변경 */
+    .action-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상품 상세 - [상품명] | ShopName</title>
+    <link rel="stylesheet" href="css/detail.css">
+</head>
+
+<body>
+
+    <header class="simple-header">
+        <h1><a href="index.html">ShopName</a></h1>
+    </header>
+
+    <main class="detail-main">
+        <section class="product-detail-container">
+
+            <div class="product-image-area">
+                <div class="main-image">
+
+                    <img src="https://picsum.photos/600/600?random=1" alt="메인 상품 이미지">
+                </div>
+                <div class="thumbnail-images">
+                    <img src="https://picsum.photos/100/100?random=2" alt="썸네일 1">
+                    <img src="https://picsum.photos/100/100?random=3" alt="썸네일 2">
+                    <img src="https://picsum.photos/100/100?random=4" alt="썸네일 3">
+                </div>
+            </div>
+
+            <div class="product-info-area">
+                <h2 class="product-title">프리미엄 클래식 코튼 티셔츠</h2>
+                <p class="product-brand">브랜드: Daily Wear Co.</p>
+
+                <div class="price-section">
+                    <span class="original-price">50,000원</span>
+                    <span class="sale-price">39,000원</span>
+                    <span class="discount-rate">22% 할인</span>
+                </div>
+
+                <hr>
+
+                <div class="options-section">
+                    <div class="option-group">
+                        <label for="color">색상</label>
+                        <select id="color" name="color">
+                            <option value="white">화이트</option>
+                            <option value="black">블랙</option>
+                            <option value="navy">네이비</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="size">사이즈</label>
+                        <select id="size" name="size">
+                            <option value="S">Small</option>
+                            <option value="M">Medium</option>
+                            <option value="L">Large</option>
+                        </select>
+                    </div>
+
+                    <div class="quantity-group">
+                        <label for="quantity">수량</label>
+                        <input type="number" id="quantity" name="quantity" value="1" min="1">
+                    </div>
+                </div>
+
+                <div class="total-price-display">
+                    총 상품 금액: <span id="total-price">39,000원</span>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn cart-btn">🛒 장바구니 담기</button>
+                    <button class="btn buy-btn">바로 구매</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="description-section">
+            <h3>상품 상세 정보</h3>
+        </section>

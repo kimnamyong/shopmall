@@ -1,0 +1,418 @@
+/* 기본 리셋 및 폰트 설정 (기존과 동일) */
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: #f4f4f4;
+ color: #333;
+}
+
+a {
+ text-decoration: none;
+ color: inherit;
+}
+
+/* 헤더 스타일 (기존과 동일) */
+header {
+ background-color: #fff;
+ padding: 15px 50px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ border-bottom: 1px solid #ddd;
+ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo h1 {
+ margin: 0;
+ color: #007BFF;
+ /* 로고 색상 변경 (파란색 계열) */
+}
+
+/* 버튼 스타일 (기존과 동일) */
+.user-actions .btn {
+ padding: 10px 15px;
+ margin-left: 10px;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+ font-weight: bold;
+ transition: background-color 0.3s;
+}
+
+.login-btn {
+ background-color: #28a745;
+ color: white;
+ width: auto !important;
+ border: none;
+ border-radius: 4px;
+ font-size: 1.1em;
+ cursor: pointer;
+ margin-top: 10px;
+ transition: background-color 0.3s;
+}
+
+.admin-btn {
+ background-color: #dc3545;
+ color: white;
+}
+
+.cart-btn {
+ background-color: #ffc107;
+ color: #333;
+}
+
+.login-btn:hover,
+.admin-btn:hover,
+.cart-btn:hover {
+ opacity: 0.85;
+}
+
+/* -------------------------------------- */
+/* 🚀 이미지 슬라이드 스타일 추가 */
+/* -------------------------------------- */
+.image-slider {
+ position: relative;
+ width: 100%;
+ height: 400px;
+ /* 슬라이드 높이 설정 */
+ background-color: #6c757d;
+ /* 배경색 (슬라이드 이미지 대용) */
+ background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://picsum.photos/1600/400?random=1');
+ /* 배경 이미지 (임시) */
+ background-size: cover;
+ background-position: center;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: white;
+ text-align: center;
+ margin-bottom: 30px;
+ box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.slider-content h2 {
+ font-size: 3em;
+ margin-bottom: 10px;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.slider-content p {
+ font-size: 1.5em;
+ text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.slide-indicator {
+ position: absolute;
+ bottom: 20px;
+}
+
+.dot {
+ height: 10px;
+ width: 10px;
+ margin: 0 5px;
+ background-color: #bbb;
+ border-radius: 50%;
+ display: inline-block;
+}
+
+.dot.active {
+ background-color: #fff;
+}
+
+/* -------------------------------------- */
+/* 메인 콘텐츠 및 상품 스타일 */
+/* -------------------------------------- */
+main {
+ padding: 20px 50px;
+ max-width: 1200px;
+ margin: 20px auto;
+ background-color: white;
+ border-radius: 8px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+ text-align: center;
+ color: #007BFF;
+ margin-bottom: 30px;
+}
+
+/* 상품 그리드 스타일: 3단 레이아웃 */
+.product-grid {
+ display: grid;
+ /* 핵심: 상품을 3열로 고정 (1fr은 사용 가능한 공간을 균등하게 나눔) */
+ grid-template-columns: repeat(3, 1fr);
+ gap: 30px;
+ /* 카드 사이 간격 */
+}
+
+.product-card {
+ background-color: #fff;
+ border: 1px solid #eee;
+ padding: 15px;
+ text-align: center;
+ border-radius: 8px;
+ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+ transition: transform 0.2s;
+}
+
+.product-card:hover {
+ transform: translateY(-5px);
+ /* 호버 시 살짝 떠오르는 효과 */
+ box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-image-placeholder {
+ width: 100%;
+ height: 200px;
+ background-color: #e9ecef; 
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: #6c757d;
+ font-weight: bold;
+ margin-bottom: 10px;
+ border-radius: 4px;
+ background-image: url('http://localhost:3000/images/a3.jpg');
+}
+
+.product-card h3 {
+ margin: 10px 0;
+}
+
+.product-card .price {
+ color: #dc3545;
+ /* 가격 강조 */
+ font-size: 1.2em;
+ font-weight: bold;
+ margin-bottom: 15px;
+}
+
+.product-card .add-to-cart {
+ background-color: #007BFF;
+ color: white;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+ transition: background-color 0.3s;
+}
+
+.product-card .add-to-cart:hover {
+ background-color: #0056b3;
+}
+
+/* 푸터 스타일 (기존과 동일) */
+footer {
+ text-align: center;
+ padding: 15px;
+ background-color: #333;
+ color: white;
+ margin-top: 20px;
+}
+
+/* ... (기존 CSS 코드는 유지) ... */
+
+
+/* -------------------------------------- */
+/* 메인 콘텐츠 및 상품 스타일 (기존) */
+/* -------------------------------------- */
+main {
+ padding: 20px;
+ /* 좌우 패딩을 줄여서 모바일에 대비 */
+ max-width: 1200px;
+ margin: 20px auto;
+ background-color: white;
+ border-radius: 8px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 상품 그리드 스타일: 데스크톱 (기본 3단) */
+.product-grid {
+ display: grid;
+ /* 기본적으로 3단 레이아웃을 사용 */
+ grid-template-columns: repeat(3, 1fr);
+ gap: 30px;
+}
+
+/* -------------------------------------- */
+/* 📱 미디어 쿼리 (반응형 코드 시작) */
+/* -------------------------------------- */
+
+/* 1. 태블릿용 레이아웃 (최대 너비 768px) */
+@media (max-width: 768px) {
+
+ /* 헤더 조정: 버튼들을 아래로 떨어뜨림 */
+ header {
+  flex-direction: column;
+  padding: 15px 20px;
+ }
+
+ .user-actions {
+  margin-top: 10px;
+ }
+
+ /* 슬라이드 높이 조정 */
+ .image-slider {
+  height: 300px;
+ }
+
+ /* 슬라이드 텍스트 크기 조정 */
+ .slider-content h2 {
+  font-size: 2em;
+ }
+
+ .slider-content p {
+  font-size: 1.2em;
+ }
+
+ /* 상품 그리드: 2단으로 변경 */
+ .product-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+ }
+
+ /* 메인 콘텐츠 패딩 조정 */
+ main {
+  margin: 10px auto;
+  padding: 15px;
+ }
+}
+
+/* 2. 모바일용 레이아웃 (최대 너비 576px) */
+@media (max-width: 576px) {
+
+ /* 헤더 버튼들을 블록 레벨로 변경 (각각 한 줄 차지) */
+ .user-actions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* 너비 확장 */
+  gap: 5px;
+  /* 버튼 사이 간격 */
+ }
+
+ .user-actions .btn {
+  margin-left: 0;
+  width: 100%;
+ }
+
+ /* 슬라이드 높이 더 조정 */
+ .image-slider {
+  height: 200px;
+ }
+
+ /* 슬라이드 텍스트 크기 더 조정 */
+ .slider-content h2 {
+  font-size: 1.5em;
+ }
+
+ .slider-content p {
+  font-size: 1em;
+ }
+
+ /* 상품 그리드: 1단으로 변경 */
+ .product-grid {
+  grid-template-columns: 1fr;
+  /* 하나의 열만 사용 */
+  gap: 15px;
+ }
+}
+
+/* ... (기존 나머지 CSS 코드는 유지) ... */
+/* ... (기존 CSS 코드 유지) ... */
+
+/* -------------------------------------- */
+/* 햄버거 버튼 기본 스타일 */
+/* -------------------------------------- */
+.hamburger-menu {
+ display: none;
+ /* 기본적으로는 숨김 (데스크톱) */
+ background: none;
+ border: none;
+ font-size: 30px;
+ cursor: pointer;
+ color: #333;
+ padding: 5px;
+}
+
+/* -------------------------------------- */
+/* 📱 미디어 쿼리 (반응형 코드) 수정 및 추가 */
+/* -------------------------------------- */
+
+/* 1. 태블릿용 레이아웃 (최대 너비 768px) */
+@media (max-width: 768px) {
+
+ /* 헤더 조정: 로고와 햄버거 버튼만 보이도록 정렬 */
+ header {
+  flex-direction: row;
+  /* 다시 가로 정렬 */
+  justify-content: space-between;
+  /* 양 끝 정렬 */
+  align-items: center;
+  padding: 15px 20px;
+ }
+
+ /* 햄버거 버튼 표시 */
+ .hamburger-menu {
+  display: block;
+  order: 2;
+  /* 햄버거 버튼을 오른쪽에 배치 */
+ }
+
+ /* 사용자 버튼 그룹 (메뉴) 초기 숨김 설정 */
+ .user-actions {
+  /* 모바일 메뉴가 접히도록 위치와 모양 설정 */
+  position: absolute;
+  top: 60px;
+  /* 헤더 높이만큼 아래에 위치 */
+  right: 0;
+  width: 100%;
+  max-height: 0;
+  /* 메뉴를 숨김 */
+  overflow: hidden;
+  flex-direction: column;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+  transition: max-height 0.3s ease-in-out;
+  /* 부드러운 애니메이션 */
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+ }
+
+ /* 메뉴가 활성화되었을 때 (JavaScript가 'active' 클래스를 추가) */
+ .user-actions.active {
+  max-height: 300px;
+  /* 메뉴 높이를 충분히 늘려 표시 */
+  padding: 10px 0;
+  /* 메뉴 내용에 패딩 추가 */
+ }
+
+ /* 메뉴 내부 버튼 스타일 조정 */
+ .user-actions .btn {
+  width: 90%;
+  margin: 5px auto;
+  /* 중앙 정렬 */
+  text-align: center;
+ }
+
+ /* ... (기존 상품 그리드 2단 설정 유지) ... */
+ .product-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+ }
+}
+
+/* 2. 모바일용 레이아웃 (최대 너비 576px) */
+@media (max-width: 576px) {
+ /* 모바일에서는 햄버거 버튼 스타일이 768px와 동일하게 적용됨 */
+
+ /* ... (기존 상품 그리드 1단 설정 유지) ... */
+ .product-grid {
+  grid-template-columns: 1fr;
+  gap: 15px;
+ }
+}
+
+/* ... (나머지 CSS 코드 유지) ... */

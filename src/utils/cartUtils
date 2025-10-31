@@ -1,0 +1,10 @@
+// CartPage.js 또는 별도의 유틸 파일에 정의
+export const getCartItems = () => {
+    try {
+        const cartItems = JSON.parse(localStorage.getItem('cartItems') || '[]');
+        return cartItems;
+    } catch (error) {
+        console.error("장바구니 데이터 로드 중 오류 발생:", error);
+        return [];
+    }
+};

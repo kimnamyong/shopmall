@@ -1,0 +1,265 @@
+/* 기본 리셋 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 단순 헤더 스타일 (detail.css와 유사) */
+.simple-header {
+    background-color: #fff;
+    padding: 15px 50px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+.simple-header h1 a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+/* 메인 장바구니 컨테이너 */
+.cart-main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-main h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+}
+
+/* 장바구니 테이블 */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.cart-table thead th {
+    background-color: #f8f9fa;
+    padding: 15px 10px;
+    text-align: center;
+    border-top: 2px solid #dee2e6;
+    border-bottom: 1px solid #dee2e6;
+    font-weight: bold;
+    color: #555;
+}
+
+.cart-table tbody td {
+    padding: 15px 10px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+}
+
+/* 컬럼 너비 조정 */
+.col-check { width: 5%; }
+.col-info { text-align: left; width: 40%; }
+.col-qty { width: 15%; }
+.col-price { width: 15%; }
+.col-manage { width: 10%; }
+.col-thumb { width: 10%; }
+
+/* 상품 썸네일 */
+.col-thumb img {
+    border: 1px solid #eee;
+    margin: 0 auto;
+}
+
+/* 수량 입력 필드 */
+.item-qty {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* 가격 정보 */
+.item-total-price {
+    font-weight: bold;
+    color: #DC3545; /* 강조색 */
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.unit-price {
+    font-size: 0.9em;
+    color: #999;
+}
+
+/* 삭제 버튼 */
+.btn-delete {
+    background: none;
+    border: 1px solid #ccc;
+    color: #777;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-delete:hover {
+    background-color: #f8f9fa;
+}
+
+/* 장바구니 요약 */
+.cart-summary {
+    display: flex;
+    justify-content: flex-end; /* 오른쪽으로 배치 */
+    margin: 40px 0;
+}
+
+.summary-box {
+    width: 100%;
+    max-width: 350px;
+    border: 2px solid #007BFF; /* 강조 테두리 */
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f8faff;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 1.1em;
+}
+
+.summary-line.total {
+    border-top: 1px solid #007BFF;
+    margin-top: 10px;
+    padding-top: 15px;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.summary-value {
+    font-weight: bold;
+}
+
+.final-total {
+    color: #DC3545;
+}
+
+/* 주문 액션 버튼 */
+.order-actions {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.order-actions a, .order-actions button {
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: background-color 0.3s;
+}
+
+.btn-continue {
+    background-color: #6c757d;
+    color: white;
+}
+.btn-continue:hover {
+    background-color: #5a6268;
+}
+
+.btn-order {
+    background-color: #007BFF;
+    color: white;
+}
+.btn-order:hover {
+    background-color: #0056b3;
+}
+
+/* -------------------------------------- */
+/* 📱 반응형 (모바일) */
+/* -------------------------------------- */
+@media (max-width: 768px) {
+    .cart-main {
+        margin: 10px;
+        padding: 10px;
+    }
+    
+    /* 테이블 구조를 단순화: 불필요한 열 숨기기 */
+    .cart-table thead {
+        display: none; /* 헤더 숨김 */
+    }
+
+    .cart-table, .cart-item, .cart-item td {
+        display: block;
+        width: 100%;
+    }
+
+    .cart-item {
+        margin-bottom: 20px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+    }
+
+    .cart-item td {
+        text-align: left;
+        border-bottom: 0;
+        padding: 8px 15px;
+    }
+    
+    /* 정보와 썸네일은 한 줄에 */
+    .col-thumb, .col-info {
+        display: inline-block;
+    }
+    .col-thumb {
+        width: 30%;
+        padding-right: 0;
+    }
+    .col-info {
+        width: 60%;
+    }
+
+    /* 수량, 금액, 관리는 별도의 행으로 분리 */
+    .col-qty, .col-price, .col-manage {
+        text-align: right;
+        border-top: 1px dashed #eee;
+    }
+    
+    .col-qty input {
+        float: right;
+    }
+    
+    .col-manage {
+        text-align: center;
+        padding-bottom: 15px;
+    }
+
+    /* 체크박스는 숨김 (모바일에서는 전체 삭제/전체 주문이 일반적) */
+    .col-check {
+        display: none;
+    }
+    
+    .order-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .order-actions a, .order-actions button {
+        margin: 0;
+        width: 100%;
+    }
+}

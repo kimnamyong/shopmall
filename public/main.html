@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>🛍️ 쇼핑몰 (3단 레이아웃 + 슬라이드)</title>
+ 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+ <header>
+  <div class="logo">
+   <h1><a href="#">ShopName</a></h1>
+  </div>
+  <button class="hamburger-menu" id="hamburger-btn">
+   &#9776; </button>
+   <nav class="user-actions" id="mobile-menu">
+        <button class="btn login-btn" onclick="location.href = 'login.html'">로그인</button>
+        <button class="btn admin-btn" onclick="location.href = 'admin.html'">관리자</button>
+        <button class="btn cart-btn" onclick="location.href = 'cart.html'">🛒 장바구니</button>
+    </nav>
+ </header>
+ 
+  <section class="image-slider swiper mySwiper">
+      <div class="swiper-wrapper">
+      
+            <div class="swiper-slide">
+        <div class="slider-content">
+         <h2>지금 최대 50% 할인!</h2>
+         <p>오늘의 특가 상품을 놓치지 마세요.</p>
+        </div>
+      </div>
+
+            <div class="swiper-slide">
+        <div class="slider-content">
+         <h2>🎁 신규 가입 혜택</h2>
+         <p>첫 구매 시 10% 추가 할인 쿠폰 제공!</p>
+        </div>
+      </div>
+
+            <div class="swiper-slide">
+        <div class="slider-content">
+         <h2>🔥 인기 상품 재입고</h2>
+         <p>베스트셀러 아이템을 다시 만나보세요.</p>
+        </div>
+      </div>
+
+   </div>
+      <div class="swiper-pagination"></div>
+
+    </section>
+
+ <main>
+  <h2>베스트 상품</h2>
+  <section class="product-grid">
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 1</div>
+    <h3>클래식 티셔츠</h3>
+    <p class="price">25,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 2</div>
+    <h3>데님 청바지</h3>
+    <p class="price">48,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 3</div>
+    <h3>레더 백</h3>
+    <p class="price">79,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 4</div>
+    <h3>스니커즈</h3>
+    <p class="price">65,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 5</div>
+    <h3>체크 셔츠</h3>
+    <p class="price">39,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+   <div class="product-card">
+    <div class="product-image-placeholder">상품 6</div>
+    <h3>후드 집업</h3>
+    <p class="price">52,000원</p>
+    <button class="add-to-cart">담기</button>
+   </div>
+  </section>
+ </main>
+
+ <footer>
+  <p>&copy; 2025 ShopName. All rights reserved.</p>
+ </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+ <script>
+  // 햄버거 메뉴 토글 기능 (원본 유지)
+  document.getElementById('hamburger-btn').onclick = function () {
+   var menu = document.getElementById('mobile-menu');
+   menu.classList.toggle('active');
+  };
+
+  // ⭐️ 6. Swiper 초기화 코드 추가 ⭐️
+  const swiper = new Swiper('.mySwiper', {
+   // 슬라이드 방향: 수평
+   direction: 'horizontal',
+   // 반복 재생
+   loop: true, 
+
+   // 페이지네이션 (점 모양 인디케이터)
+   pagination: {
+     el: '.swiper-pagination',
+     clickable: true, // 점을 클릭하여 이동 가능
+   },
+   
+   // 자동 재생 (3초마다)
+   autoplay: {
+     delay: 3000,
+     disableOnInteraction: false, // 사용자 상호작용 후에도 자동 재생 유지
+   },
+   
+   // 추가적인 CSS를 적용하기 위해 slide-indicator 클래스를 재사용 가능
+   // 예를 들어, .image-slider .swiper-pagination에 커스텀 스타일을 지정할 수 있습니다.
+  });
+ </script>
+</body>
+
+</html>

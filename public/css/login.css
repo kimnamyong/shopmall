@@ -1,0 +1,94 @@
+/* 기본 리셋 및 배경 설정 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* 쇼핑몰 배경색과 유사하게 설정 */
+    display: flex; /* Flexbox를 사용하여 전체 컨테이너를 중앙 정렬 */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* 뷰포트 전체 높이 사용 */
+    margin: 0;
+}
+
+/* 로그인 컨테이너 스타일 */
+.login-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; /* 폼 최대 너비 설정 */
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+/* 입력 그룹 스타일 */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input[type="text"],.input-group input[type="email"]
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* 패딩이 너비에 포함되도록 */
+    font-size: 1em;
+}
+
+.input-group input:focus {
+    border-color: #007BFF; /* 포커스 시 색상 변경 */
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* 로그인 버튼 스타일 */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #007BFF; /* 쇼핑몰 헤더 버튼과 유사한 색상 사용 */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+/* 추가 링크 스타일 */
+.extra-links {
+    margin-top: 25px;
+    font-size: 0.9em;
+}
+
+.extra-links a {
+    color: #007BFF;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.extra-links a:hover {
+    text-decoration: underline;
+}
+
+.extra-links span {
+    color: #ccc;
+}

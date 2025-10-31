@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>장바구니 🛒 - ShopName</title>
+    <link rel="stylesheet" href="css/cart.css"> </head>
+<body>
+    <header class="simple-header">
+        <h1><a href="index.html">ShopName</a></h1>
+    </header>
+    <main class="cart-main">
+        <h2>🛒 나의 장바구니</h2>
+        <section class="cart-items">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th class="col-check"><input type="checkbox" id="check-all"></th>
+                        <th class="col-info" colspan="2">상품 정보</th>
+                        <th class="col-qty">수량</th>
+                        <th class="col-price">상품 금액</th>
+                        <th class="col-manage">관리</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="cart-item">
+                        <td class="col-check"><input type="checkbox" checked></td>
+                        <td class="col-thumb">
+                            <img src="https://picsum.photos/80/80?random=1" alt="상품 1 썸네일">
+                        </td>
+                        <td class="col-info">
+                            <p class="item-name">프리미엄 클래식 코튼 티셔츠 (화이트/M)</p>
+                        </td>
+                        <td class="col-qty">
+                            <input type="number" value="2" min="1" class="item-qty">
+                        </td>
+                        <td class="col-price">
+                            <span class="item-total-price">78,000원</span>
+                            <p class="unit-price">(39,000원/개)</p>
+                        </td>
+                        <td class="col-manage">
+                            <button class="btn-delete">삭제</button>
+                        </td>
+                    </tr>
+                    
+                    <tr class="cart-item">
+                        <td class="col-check"><input type="checkbox" checked></td>
+                        <td class="col-thumb">
+                            <img src="https://picsum.photos/80/80?random=2" alt="상품 2 썸네일">
+                        </td>
+                        <td class="col-info">
+                            <p class="item-name">데님 청바지 (블루/L)</p>
+                        </td>
+                        <td class="col-qty">
+                            <input type="number" value="1" min="1" class="item-qty">
+                        </td>
+                        <td class="col-price">
+                            <span class="item-total-price">48,000원</span>
+                            <p class="unit-price">(48,000원/개)</p>
+                        </td>
+                        <td class="col-manage">
+                            <button class="btn-delete">삭제</button>
+                        </td>
+                    </tr>
+
+                    </tbody>
+            </table>
+        </section>
+
+        <section class="cart-summary">
+            <div class="summary-box">
+                <div class="summary-line">
+                    <span>총 상품 금액</span>
+                    <span class="summary-value">126,000 원</span>
+                </div>
+                <div class="summary-line">
+                    <span>배송비</span>
+                    <span class="summary-value delivery-fee">+ 3,000 원</span>
+                </div>
+                <div class="summary-line total">
+                    <span>총 결제 예상 금액</span>
+                    <span class="summary-value final-total">129,000 원</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="order-actions">
+            <a href="index.html" class="btn-continue">쇼핑 계속하기</a>
+            <button class="btn-order">선택 상품 주문하기</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ShopName. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

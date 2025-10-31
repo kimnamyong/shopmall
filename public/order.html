@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>주문/결제 - ShopName</title>
+    <link rel="stylesheet" href="css/order.css"> </head>
+<body>
+
+    <header class="simple-header">
+        <h1><a href="main.html">ShopName</a></h1>
+    </header>
+
+    <main class="order-main">
+        <h2>🛍️ 주문/결제</h2>
+
+        <form class="order-form" action="/submit_order" method="POST">
+            
+            <section class="order-section delivery-info">
+                <h3>배송지 정보</h3>
+                <div class="input-group">
+                    <label for="name">수령인</label>
+                    <input type="text" id="name" name="recipient_name" required>
+                </div>
+                <div class="input-group address-group">
+                    <label for="postcode">주소</label>
+                    <input type="text" id="postcode" name="postcode" placeholder="우편번호" required>
+                    <button type="button" class="btn-search-addr">주소 검색</button>
+                    <input type="text" id="addr1" name="address1" placeholder="기본 주소" required>
+                    <input type="text" id="addr2" name="address2" placeholder="상세 주소 (동/호수)">
+                </div>
+                <div class="input-group">
+                    <label for="phone">연락처</label>
+                    <input type="tel" id="phone" name="phone_number" placeholder="예: 010-1234-5678" required>
+                </div>
+                <div class="input-group">
+                    <label for="memo">배송 요청 사항</label>
+                    <input type="text" id="memo" name="delivery_memo" placeholder="문 앞에 놓아주세요 등">
+                </div>
+            </section>
+
+            <section class="order-section product-summary">
+                <h3>주문 상품 정보</h3>
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>상품명</th>
+                            <th>수량</th>
+                            <th>금액</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>프리미엄 클래식 코튼 티셔츠 (화이트/M)</td>
+                            <td>2개</td>
+                            <td>78,000원</td>
+                        </tr>
+                        <tr>
+                            <td>데님 청바지 (블루/L)</td>
+                            <td>1개</td>
+                            <td>48,000원</td>
+                        </tr>
+                        <tr class="summary-total">
+                            <td colspan="2">총 상품 금액</td>
+                            <td>126,000원</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            
+            <section class="order-section payment-method">
+                <h3>결제 수단</h3>
+                <div class="payment-options">
+                    <label><input type="radio" name="payment" value="card" checked> 신용카드 / 체크카드</label>
+                    <label><input type="radio" name="payment" value="bank"> 무통장 입금</label>
+                    <label><input type="radio" name="payment" value="kakao"> 카카오페이</label>
+                    <label><input type="radio" name="payment" value="naver"> 네이버페이</label>
+                </div>
+                <div class="bank-info hidden">
+                    <p>입금 계좌: **국민은행 123456-04-789012 (주)샵네임**</p>
+                    <p class="warning-text">주문 후 3일 이내 미입금 시 자동 취소됩니다.</p>
+                </div>
+            </section>
+            
+            <section class="order-section final-payment">
+                <h3>최종 결제 금액</h3>
+                <div class="payment-box">
+                    <div class="payment-row">
+                        <span>상품 합계</span>
+                        <span class="value">126,000 원</span>
+                    </div>
+                    <div class="payment-row">
+                        <span>배송비</span>
+                        <span class="value delivery-fee">+ 3,000 원</span>
+                    </div>
+                    <div class="payment-row total-row">
+                        <span>총 결제 금액</span>
+                        <span class="final-value">129,000 원</span>
+                    </div>
+                </div>
+                
+                <div class="agreement">
+                    <label>
+                        <input type="checkbox" id="agreement" required> 
+                        주문 내용을 확인하였으며, 결제에 동의합니다.
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-complete-order">129,000원 결제하기</button>
+            </section>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ShopName. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('input[name="payment"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const bankInfo = document.querySelector('.bank-info');
+                if (this.value === 'bank') {
+                    bankInfo.classList.remove('hidden');
+                } else {
+                    bankInfo.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

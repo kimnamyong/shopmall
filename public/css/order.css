@@ -1,0 +1,228 @@
+/* 기본 리셋 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 단순 헤더 스타일 */
+.simple-header {
+    background-color: #fff;
+    padding: 15px 50px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+.simple-header h1 a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+/* 메인 컨테이너 */
+.order-main {
+    max-width: 800px; /* 주문 페이지는 중앙 집중적으로 너비를 제한 */
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.order-main h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+}
+
+/* 각 섹션 스타일 */
+.order-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.order-section h3 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #007BFF;
+    font-size: 1.3em;
+}
+
+/* 입력 그룹 스타일 */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.input-group input[type="text"],
+.input-group input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+/* 주소 그룹 특수 처리 */
+.address-group input {
+    display: block;
+    margin-bottom: 10px;
+}
+.address-group #postcode {
+    width: 150px;
+    display: inline-block;
+    margin-right: 10px;
+}
+.btn-search-addr {
+    padding: 10px 15px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 상품 요약 테이블 */
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.summary-table th, .summary-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px dashed #eee;
+}
+.summary-table th {
+    background-color: #f8f9fa;
+}
+.summary-table td:nth-child(2), .summary-table td:nth-child(3) {
+    text-align: right;
+    width: 15%;
+}
+.summary-table .summary-total td {
+    border-top: 2px solid #ddd;
+    font-weight: bold;
+    color: #333;
+    padding-top: 15px;
+}
+
+/* 결제 수단 선택 */
+.payment-options label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+    cursor: pointer;
+}
+.bank-info {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    border-radius: 4px;
+}
+.bank-info.hidden {
+    display: none;
+}
+.warning-text {
+    color: #856404;
+    font-size: 0.9em;
+}
+
+/* 최종 결제 금액 */
+.payment-box {
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f8faff;
+    margin-bottom: 20px;
+}
+.payment-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+.payment-row .value {
+    font-weight: bold;
+}
+.payment-row.total-row {
+    border-top: 1px solid #007BFF;
+    margin-top: 10px;
+    padding-top: 15px;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+.payment-row .final-value {
+    color: #DC3545;
+}
+
+/* 동의 체크박스 */
+.agreement {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+}
+
+/* 결제 완료 버튼 */
+.btn-complete-order {
+    width: 100%;
+    padding: 20px;
+    background-color: #DC3545; /* 강렬한 색상으로 결제 버튼 강조 */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.3em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.btn-complete-order:hover {
+    background-color: #c82333;
+}
+
+/* 푸터 (기존과 동일) */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 30px;
+}
+
+/* 📱 반응형 */
+@media (max-width: 600px) {
+    .order-main {
+        margin: 10px;
+        padding: 10px;
+    }
+    .order-section {
+        padding: 15px;
+    }
+    .address-group #postcode {
+        width: 100%;
+        display: block;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .btn-search-addr {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .summary-table td:nth-child(2), .summary-table td:nth-child(3) {
+        width: 25%;
+    }
+    .payment-options label {
+        display: block;
+        margin: 5px 0;
+    }
+}
